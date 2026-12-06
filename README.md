@@ -12,17 +12,17 @@
 
 <br clear="right">
 
-### 🧭 游戏资料与任务导航
+### 🧭 游戏资料、地图与任务导航
 
 <a href="https://github.com/moshoutegong/DogeIcons">
   <img align="right" src="https://raw.githubusercontent.com/moshoutegong/DogeIcons/main/01_%E6%8E%A2%E9%99%A9_03_%E6%8C%87%E5%8D%97%E9%92%88.png" alt="指南针探险柴犬" width="96">
 </a>
 
 - **[pfQuest-CoA-ArdenWoW](https://github.com/moshoutegong/pfQuest-CoA-ArdenWoW)** — 面向 CoA（v1.5.1+）与 ArdenWoW 的 pfQuest 中文增强版，持续补全任务、NPC、物件坐标与中文校正。
+- **[BossMapPins](https://github.com/moshoutegong/BossMapPins)** — WoW 3.3.5a / 飞升魔兽极简副本地图 Boss 图标插件：在原生 M 地图显示 74 个副本 403 位 Boss 圆形头像、击杀红叉与悬停名称提示，支持自制副本自动收录。
 - **[COA 中文资料站](https://github.com/moshoutegong/coa-website)** — 21 个职业、70 个专精的天赋模拟器和双语技能图鉴，统一技能与天赋译名，整套汉化已收录于黑猫助手。
 - **[世界铸造简中资料](https://github.com/moshoutegong/Worldforged-data-CN)** — 整理物品拾取点位、装备升级路线与数据出处，方便查找和对照。
-- **[CoA 任务助手](https://github.com/moshoutegong/coa-questie-CN)** — Questie-X 的 CoA 兼容整合包，提供任务标记、追踪与导航。
-- **数据整理与留存**：[Ascension 数据集](https://github.com/moshoutegong/ascension-data-CN) · [离线数据库存档](https://github.com/moshoutegong/AcensionOfflineDatabase) · [QuestieDB](https://github.com/moshoutegong/QuestieDB-CN) · [Ascension 任务数据库](https://github.com/moshoutegong/Questie-X-AscensionDB-CN)
+- **数据整理与留存**：[CoA 任务助手](https://github.com/moshoutegong/coa-questie-CN) · [Ascension 数据集](https://github.com/moshoutegong/ascension-data-CN) · [离线数据库存档](https://github.com/moshoutegong/AcensionOfflineDatabase) · [QuestieDB](https://github.com/moshoutegong/QuestieDB-CN) · [Ascension 任务数据库](https://github.com/moshoutegong/Questie-X-AscensionDB-CN)
 
 <br clear="right">
 
@@ -36,10 +36,10 @@
 
 | 方向 | 项目 |
 | --- | --- |
-| 地图与探索 | **[BossMapPins](https://github.com/moshoutegong/BossMapPins)**（74 副本 403 位 Boss 头像与击杀标记） · [LootCollector 宝藏助手](https://github.com/moshoutegong/LootCollector-zhCN) |
 | 界面整合 | [DragonUI · Arden](https://github.com/moshoutegong/DragonUI-Arden) · [CoA](https://github.com/moshoutegong/DragonUI-CoA-CN) · [3.3.5](https://github.com/moshoutegong/DragonUI-3.3.5) |
 | 姓名板与头像 | [Kui Nameplates](https://github.com/moshoutegong/Kui_Nameplates-CN) · [UnitFramesImproved](https://github.com/moshoutegong/UnitFramesImproved-CN) |
-| 副本与队伍 | [Instance Journal](https://github.com/moshoutegong/InstanceJournal) · [Dungeon Journal](https://github.com/moshoutegong/N-Dungeon-Journal-CN) · [SquidBots 机器人管理](https://github.com/moshoutegong/SquidBots-Lite-CN) |
+| 探索与队伍 | [LootCollector 宝藏助手](https://github.com/moshoutegong/LootCollector-zhCN) · [SquidBots 机器人管理](https://github.com/moshoutegong/SquidBots-Lite-CN) |
+| 副本资料 | [Instance Journal](https://github.com/moshoutegong/InstanceJournal) · [Dungeon Journal](https://github.com/moshoutegong/N-Dungeon-Journal-CN) |
 | 画面增强 | [体积雾与水面汉化](https://github.com/moshoutegong/coa-vfog-CN) · [Arden 高清补丁安装器](https://github.com/moshoutegong/ArdenWoW-HD-Installer-CN) · [CoA 高清整合包](https://github.com/moshoutegong/Conquest-of-Azeroth-Ultra-HD-Graphics-Modpack-CN) |
 
 <br clear="right">
